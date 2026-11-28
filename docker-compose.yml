@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  db-estudiantes:
+    image: mysql:8.0
+    container_name: mysql-estudiantes
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: universidad_estudiantes
+    ports:
+      - "3308:3306"
+    volumes:
+      - ./estudiantes-service/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+  db-cursos:
+    image: mysql:8.0
+    container_name: mysql-cursos
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: universidad_cursos
+    ports:
+      - "3307:3306"
+    volumes:
+      - ./cursos-service/init.sql:/docker-entrypoint-initdb.d/init.sql
