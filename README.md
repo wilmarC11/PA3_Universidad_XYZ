@@ -1,4 +1,4 @@
-# PA3 - Universidad Tecnológica XYZ
+# PA3 - Universidad Tecnológica XYZ -Continental
 
 ## Descripción
 Sistema backend de gestión académica basado en microservicios para estudiantes y cursos.
